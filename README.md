@@ -54,8 +54,8 @@ If you refer to this work, please cite the preprint:
 
 ## License
 
-The notebooks and example data in this repository are released under
-**CC-BY-4.0**. This license does not cover the NEXHEDRA software, which is
+The notebooks and example data in this repository are released under the
+**MIT License**. This license does not cover the NEXHEDRA software, which is
 distributed separately.
 
 ## Author

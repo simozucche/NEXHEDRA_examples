@@ -16,7 +16,7 @@
 
 </div>
 
-> Zucchelli, S. *[Title of preprint]*. ChemRxiv, 2026. DOI: [add DOI]
+> Zucchelli, S. *NEXHEDRA: A Python toolkit for automated face-, edge- and hybrid-connectivity construction of polyhedral molecular architectures*. ChemRxiv, 2026. DOI: [to be added]
 
 This repository contains the example notebooks, input building blocks and
 generated outputs discussed in the preprint. The notebooks are provided

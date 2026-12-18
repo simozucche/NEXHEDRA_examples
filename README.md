@@ -38,13 +38,13 @@ Built on top of [stk](https://github.com/lukasturcani/stk), [RDKit](https://www.
 
 Walkthroughs and case studies in [`examples/`](./examples):
 
-- [Quick Start - How to build capped_building_blocks](./examples/Capped_building_blocks.ipynb)
-- [Adding new Polyhedral Meshes and associated Framework Topologies](./examples/adding_new_meshes_and_topologies.ipynb)
-- [One single building block functionality - Carbon Fullerenes case study](./examples/Carbon_based_polyhedra.ipynb)
-- [Vertex to index heterotopicity functionality - Boron-Nitride NanoCages case study](./examples/Boron_based_polyhedra.ipynb)
-- [Ratio heterotopicity functionality - POCs (Porous Organic Cages) case study](./examples/fully_organic_polyhedra.ipynb)
-- [Polyhedra of polyhedra - Silicon Zeolites case study](./examples/Silicon_based_polyhedra.ipynb)
-- [The biggest discrete single polyhedral unit - MOCs (Metal Organic Cages) case study](./examples/metal_organic_polyhedra.ipynb)
+- [Quick Start - How to build capped_building_blocks](https://colab.research.google.com/github/simozucche/NEXHEDRA_examples/blob/main/examples/Capped_building_blocks.ipynb)
+- [Adding new Polyhedral Meshes and associated Framework Topologies](https://colab.research.google.com/github/simozucche/NEXHEDRA_examples/blob/main/examples/adding_new_meshes_and_topologies.ipynb)
+- [One single building block functionality - Carbon Fullerenes case study](https://colab.research.google.com/github/simozucche/NEXHEDRA_examples/blob/main/examples/Carbon_based_polyhedra.ipynb)
+- [Vertex to index heterotopicity functionality - Boron-Nitride NanoCages case study](https://colab.research.google.com/github/simozucche/NEXHEDRA_examples/blob/main/examples/Boron_based_polyhedra.ipynb)
+- [Ratio heterotopicity functionality - POCs (Porous Organic Cages) case study](https://colab.research.google.com/github/simozucche/NEXHEDRA_examples/blob/main/examples/fully_organic_polyhedra.ipynb)
+- [Polyhedra of polyhedra - Silicon Zeolites case study](https://colab.research.google.com/github/simozucche/NEXHEDRA_examples/blob/main/examples/Silicon_based_polyhedra.ipynb)
+- [The biggest discrete single polyhedral unit - MOCs (Metal Organic Cages) case study](https://colab.research.google.com/github/simozucche/NEXHEDRA_examples/blob/main/examples/metal_organic_polyhedra.ipynb)
 
 ## Citation
 

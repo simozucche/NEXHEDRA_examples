@@ -50,7 +50,7 @@ Walkthroughs and case studies in [`examples/`](./examples):
 
 If you refer to this work, please cite the preprint:
 
-> Zucchelli, S. *[Title of preprint]*. ChemRxiv, 2026. DOI: [add DOI]
+> Zucchelli, S. *NEXHEDRA: A Python toolkit for automated face-, edge- and hybrid-connectivity construction of polyhedral molecular architectures*. ChemRxiv, 2026. DOI: to be added
 
 ## License
 

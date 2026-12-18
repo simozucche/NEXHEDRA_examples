@@ -26,43 +26,6 @@ Built on top of [stk](https://github.com/lukasturcani/stk), [RDKit](https://www.
 - Interactive 3D visualization in Jupyter via `py3Dmol`
 - Command-line and Python API access through a single entry point (`poly_forge`)
 
-## Installation
-
-### Option 1 — conda environment (recommended)
-
-```bash
-git clone https://github.com/simozucche/NEXHEDRA.git
-cd NEXHEDRA
-conda env create -f environment.yml
-conda activate nexhedra
-```
-
-### Option 2 — plain pip, in your own environment
-
-```bash
-git clone https://github.com/simozucche/NEXHEDRA.git
-cd NEXHEDRA
-conda create -n nexhedra python=3.12 -y
-conda activate nexhedra
-pip install -e .
-```
-
-### Verify the install
-
-```bash
-python -c "from NEXHEDRA.main import poly_forge; poly_forge()"
-```
-
-If you see NEXHEDRA run without errors, the install is working. This same check runs automatically on every push via [GitHub Actions](.github/workflows/Install_check.yml).
-
-## Quick start
-
-```python
-from NEXHEDRA.main import poly_forge
-
-poly_forge()
-```
-
 ## Tutorials - Examples
 
 For full walkthroughs, see the notebooks in [`examples/`](./examples), which cover:
@@ -74,22 +37,6 @@ For full walkthroughs, see the notebooks in [`examples/`](./examples), which cov
 - [Ratio heterotopicity functionality - POCs (Porous Organic Cages) case study](https://colab.research.google.com/github/simozucche/NEXHEDRA/blob/main/examples/fully_organic_polyhedra.ipynb)
 - [Polyhedra of polyhedra - Silicon Zeolites case study](https://colab.research.google.com/github/simozucche/NEXHEDRA/blob/main/examples/Silicon_based_polyhedra.ipynb)
 - [The biggest discrete single polyhedral unit - MOCs (Metal Organic Cages) case study](https://colab.research.google.com/github/simozucche/NEXHEDRA/blob/main/examples/metal_organic_polyhedra.ipynb)
-
-## Documentation
-
-- Reference images/diagrams: [`docs/images/`](./docs/images)
-  
-## Testing
-
-Run the test suite locally with:
-
-​```bash
-pytest tests/test_import.py
-​```
-
-Continuous integration is handled via GitHub Actions:
-- **`.github/workflows/pytest.yml`** — runs the pytest suite on every push/PR
-- **`.github/workflows/install_check.yml`** — verifies the package installs cleanly in a fresh environment
 
 ## Citation
 

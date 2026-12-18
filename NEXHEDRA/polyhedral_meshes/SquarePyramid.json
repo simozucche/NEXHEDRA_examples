@@ -1,0 +1,112 @@
+{
+  "name": "Square Pyramid",
+  "type": "polyhedral_mesh",
+  "constants": {
+    "C0": 0.7071067811865476
+  },
+  "vertexes": {
+    "V0": [
+      "C0",
+      "0.0",
+      "0.0"
+    ],
+    "V1": [
+      "-C0",
+      "0.0",
+      "0.0"
+    ],
+    "V2": [
+      "0.0",
+      "C0",
+      "0.0"
+    ],
+    "V3": [
+      "0.0",
+      "-C0",
+      "0.0"
+    ],
+    "V4": [
+      "0.0",
+      "0.0",
+      "C0"
+    ]
+  },
+  "faces": [
+    [
+      0,
+      3,
+      1,
+      2
+    ],
+    [
+      4,
+      0,
+      2
+    ],
+    [
+      4,
+      2,
+      1
+    ],
+    [
+      4,
+      1,
+      3
+    ],
+    [
+      4,
+      3,
+      0
+    ]
+  ],
+  "edges": [
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      3,
+      4
+    ]
+  ],
+  "metadata": {
+    "num_vertices": 5,
+    "num_edges": 8,
+    "num_faces": 5,
+    "num_constants": 1,
+    "face_types": {
+      "triangle": 4,
+      "quadrilateral": 1
+    },
+    "face_type_distribution": {
+      "4": 1,
+      "3": 4
+    },
+    "euler_characteristic": 2,
+    "source": "https://dmccooey.com/polyhedra"
+  }
+}

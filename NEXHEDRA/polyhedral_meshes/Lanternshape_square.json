@@ -1,0 +1,111 @@
+{
+  "name": "Lanternshape",
+  "type": "polyhedral_mesh",
+  "constants": {},
+  "vertexes": {
+    "V0": [
+      "0.0",
+      "0.5",
+      "0.0"
+    ],
+    "V1": [
+      "0.0",
+      "-0.5",
+      "0.0"
+    ],
+    "V2": [
+      "0.5",
+      "0.0",
+      "0.0"
+    ],
+    "V3": [
+      "0.0",
+      "0.0",
+      "0.5"
+    ],
+    "V4": [
+      "-0.5",
+      "0.0",
+      "0.0"
+    ],
+    "V5": [
+      "0.0",
+      "0.0",
+      "-0.5"
+    ]
+  },
+  "faces": [
+    [
+      0,
+      2,
+      1
+    ],
+    [
+      0,
+      3,
+      1
+    ],
+    [
+      0,
+      4,
+      1
+    ],
+    [
+      0,
+      5,
+      1
+    ]
+  ],
+  "edges": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      5
+    ]
+  ],
+  "metadata": {
+    "num_vertices": 6,
+    "num_edges": 9,
+    "num_faces": 4,
+    "num_constants": 0,
+    "face_types": {
+      "triangle": 4
+    },
+    "face_type_distribution": {
+      "3": 4
+    },
+    "euler_characteristic": 1,
+    "source": "https://dmccooey.com/polyhedra"
+  }
+}
